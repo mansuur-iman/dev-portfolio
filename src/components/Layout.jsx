@@ -1,5 +1,6 @@
 import { Outlet } from "react-router";
 import Navbar from "./Navbar";
+import Footer from "./Footer";
 import styles from "./Layout.module.css";
 
 export default function Layout() {
@@ -9,6 +10,7 @@ export default function Layout() {
       <main className={styles.mainContent}>
         <Outlet />
       </main>
+      <Footer />
     </div>
   );
 }
